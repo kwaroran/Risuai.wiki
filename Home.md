@@ -1,1 +1,1 @@
-Welcome to the RisuAIwiki!
+Welcome to the RisuAI wiki!
