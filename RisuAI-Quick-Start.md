@@ -37,3 +37,5 @@ If your screen is small, your screen might hide the Chatscreen when sidebar is o
    - Character Icon: The chat icon of the Character
    - Additional Character Screen: Uses another screen to show the character's image depending to the situation. we won't go in detail in quick start.
 
+## Chatscreen
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/525c9f32-c792-408b-a698-28e760b484d5)
