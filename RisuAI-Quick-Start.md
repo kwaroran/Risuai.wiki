@@ -27,4 +27,13 @@ If your screen is small, your screen might hide the Chatscreen when sidebar is o
 ## Character Settings Sidebar
 ![image](https://github.com/kwaroran/RisuAI/assets/116663078/15045ec8-93a7-453a-acac-062c97fa06e7)
 
-Character Settings Sidebar has headers and etc.
+ - Character Settings Sidebar has icon buttons in the top to change page of the settings. in quick start, we will only talk about Basic Character Settings (first page, human icon) and Character Display (smile icon)
+ - Basic Settings
+   - Description: Description about the character. AI will print the contents by referring to this.
+   - First Message: First message of the character.
+   - Author's Note: A note that highly influences AI's output. use this for the content that you want character to do next, or describe the current situation to make AI work understand the situation better. unlike other settings, Author's Note is embedded into the chat, so it would not be included when character is exported
+   - Toggle NSFW/Jailbreak: Makes AI to generate NSFW content better. If you turn it on, the AI will drive you to the NSFW scene, so I recommend leaving it on only in the NSFW scene. in some models, it might work less the way it should, or do the worse.
+ - Character Display
+   - Character Icon: The chat icon of the Character
+   - Additional Character Screen: Uses another screen to show the character's image depending to the situation. we won't go in detail in quick start.
+
