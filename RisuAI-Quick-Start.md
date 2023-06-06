@@ -7,9 +7,9 @@ For all features and more detailed description see other wiki pages.
 ![Img](https://github.com/kwaroran/RisuAI/assets/116663078/ea2ae1ae-2c57-481d-b642-920a7141c493)
 
 RisuAI's Screen can be divided into three parts.
- - (A) Character List
- - (B) Character Settings Sidebar
- - (C) Chatscreen
+ - (A) [Character List](#Character-List)
+ - (B) [Character Settings Sidebar](#Character-Settings-Sidebar)
+ - (C) [Chatscreen](#Chatscreen)
 
 In this page, we will group Character List and Character Settings Sidebar to describe more easily.
 
@@ -39,4 +39,15 @@ If your screen is small, your screen might hide the Chatscreen when sidebar is o
 
 ## Chatscreen
 ![image](https://github.com/kwaroran/RisuAI/assets/116663078/525c9f32-c792-408b-a698-28e760b484d5)
-**WIP**
+ - (A) Chat Input
+ - (B) Send Button: Sends the inputed chat to character
+ - (C) Chat Menu Button: Opens the chat menu. chat menu is described in [chat menu](#Chat-Menu) section
+ - (D) In Message Buttons: described in [In Message Buttons](#In-Message-Buttons) section
+
+### Chat Menu
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/ef702646-991d-49e0-a344-5d0628eede5f)
+ - Chat List: Opens the character's chat list. you can start a new chat or go back to old chat using this.
+ - Translate Input: Translates Input to english. this option is only visible when you configured translator
+ - Auto Suggest: Suggestes user's input.
+ - Regenerate: Regenerates last response. doesn't work when there is only first message.
+
