@@ -1,9 +1,9 @@
 # RisuAI Quick Start
 
 This page tells you the basic features for the app, and common questions.
-For all features and more detailed description see other wiki pages.
+For other features and more detailed description, see other wiki pages.
 
-# Basic
+# Basic Screen
 ![Img](https://github.com/kwaroran/RisuAI/assets/116663078/ea2ae1ae-2c57-481d-b642-920a7141c493)
 
 RisuAI's Screen can be divided into three parts.
@@ -57,3 +57,28 @@ If your screen is small, your screen might hide the Chatscreen when sidebar is o
  - (B) Remove: Removes the message
  - (C) Translate: Translates message to configured language. this option is only visible when you configured translator
  - (D) Swipe: regenerates message or go back before the regeneration.
+
+# Basic Settings
+You can go to global settings by submenu in [Character List](#Character-List)
+
+## User
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/effc8b22-4dbc-486f-882f-699ac9954ae4)
+ - Your Icon: Your Icon that would be displayed in the chat
+ - Your Name: Your Nickname that would be displayed in the chat
+
+## Chat Bot
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/adde6cdf-6aaf-4a57-818a-43a7a50b39ce)
+ - Model: the AI type that you'll use.
+ - API Key: the API key for your chat. required for usage.
+
+## Frequently Asked Questions
+ - How do I get OpenAI API key?
+  - you can create in [here](https://platform.openai.com/account/api-keys), you have to make a openai api key.
+
+### Errors
+ - Error: The minimum required token is greater than max context size
+   - Your character description is too long, try reducing it.
+ - Error: You exceeded your current quota, please check your plan and billing details.
+   - Your OpenAI free usage is exceeded. you have to register your card in [openai payment methods](https://platform.openai.com/account/billing/payment-methods)
+ - invalid_api_key
+   - Your OpenAI key is invaild. you might put wrong api key
