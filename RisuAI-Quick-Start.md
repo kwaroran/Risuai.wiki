@@ -73,7 +73,7 @@ You can go to global settings by submenu in [Character List](#Character-List)
 
 ## Frequently Asked Questions
  - How do I get OpenAI API key?
-  - you can create in [here](https://platform.openai.com/account/api-keys), you have to make a openai api key.
+   - you can create in [here](https://platform.openai.com/account/api-keys), you have to make a openai api key.
 
 ### Errors
  - Error: The minimum required token is greater than max context size
