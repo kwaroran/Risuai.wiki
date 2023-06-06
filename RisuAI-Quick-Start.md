@@ -51,3 +51,9 @@ If your screen is small, your screen might hide the Chatscreen when sidebar is o
  - Auto Suggest: Suggestes user's input.
  - Regenerate: Regenerates last response. doesn't work when there is only first message.
 
+### In-Message-Buttons
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/e9fef169-1f63-43be-a38b-18a39e8c572e)
+ - (A) Edit: Edits the message
+ - (B) Remove: Removes the message
+ - (C) Translate: Translates message to configured language. this option is only visible when you configured translator
+ - (D) Swipe: regenerates message or go back before the regeneration.
