@@ -21,3 +21,9 @@ If the setting is not Auxiliary Model, you have to provide an API key. usely Ope
 You can also see the SuperMemory Prompt in the settings too. SuperMemory Prompt decides what prompt should be sent to summarize. if you leave it blank, it will use the default prompt. leaving blank is recommended.
 
 After it is all setup, you can able it in the setting of a character.
+
+# TTS
+## What is TTS in RisuAI?
+
+TTS (Text to speech) makes character's response to a speech. you can config at the character screen, and set it per-character. As of 1.24.2 version, currently three providers ElevenLabs, Web Speech and VOICEVOX
+
