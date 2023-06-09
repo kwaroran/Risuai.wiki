@@ -77,3 +77,6 @@ Before configuring in character, you must provide an url.
 1. Go to the App's settings > Other bots > VOICEVOX URL and put it.
 
 Then you can go to the character's TTS screen and select the provider to VOICEVOX. and set the Speech.
+
+# Lorebook
+
