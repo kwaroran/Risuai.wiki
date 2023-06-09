@@ -79,4 +79,8 @@ Before configuring in character, you must provide an url.
 Then you can go to the character's TTS screen and select the provider to VOICEVOX. and set the Speech.
 
 # Lorebook
-
+# Regex Script
+# Translator
+# Additional Assets
+# Additional Character Screen
+# Background Embedding
