@@ -1,9 +1,3 @@
-> Additional Program Required ❓
->
-> AI Model Required ❌
-> 
-> Non-Chat AI Model API key Needed ❓
-
 # What is TTS in RisuAI?
 
 TTS (Text to speech) makes character's response to a speech. you can config at the character screen, and set it per-character. As of 1.24.2 version, currently three providers ElevenLabs, Web Speech and VOICEVOX. the config is different for each provider.
