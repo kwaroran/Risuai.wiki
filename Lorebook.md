@@ -16,3 +16,6 @@ Lore has four main things to write. `Name`, `Activation Keys`, `Insertion Order`
  - Prompt: Prompt of the lore. if the lore is activated, the key would be
 
 This is a example of a complete lore
+![image](https://github.com/kwaroran/RisuAI/assets/116663078/2896f473-0527-4957-a320-4b6defce25c9)
+
+In this example, we used "hara,idol" as `Activation Keys`. this means every time `hara` or `idol` is apperared in the chat, hara's prompt(information) would be inserted.
