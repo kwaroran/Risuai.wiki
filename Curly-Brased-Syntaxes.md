@@ -89,3 +89,6 @@ sets the variable named `<varname2>` to caculation of `var1 / value`, and remain
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_min::a::100}}`
+
+# Other Informations
+using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`
