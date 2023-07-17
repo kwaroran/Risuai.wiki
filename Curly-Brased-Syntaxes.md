@@ -92,3 +92,4 @@ If the varable is a string, it would make varable NaN.
 
 # Other Informations
  - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`
+ - you can also nest the syntax, like: `{{calc::9 + {{getvar::a}} + 1}}`
