@@ -62,9 +62,9 @@ only works when this syntax is in the chat or first message, otherwize it would 
  - example: `{{setvar::a::10}}`
 
 #### `{{addvar::<varname>::<val>}}`
-adds `<val>` to the variable named `<varname>`
-If the varable is a string, it would make varable NaN
-If the varable is not set, it might not work propally
+adds `<val>` to the variable named `<varname>`.
+If the varable is a string, it would make varable NaN.
+If the varable is not set, it might not work propally.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
  - example: `{{addvar::a::5}}`
 
