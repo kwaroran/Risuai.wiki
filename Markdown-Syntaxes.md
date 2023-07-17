@@ -13,4 +13,8 @@ For example, you can use:
 
 And you can also make tables, seperators... and more!
 
-For full syntax, checkout: https://www.markdownguide.org/basic-syntax/ and https://www.markdownguide.org/extended-syntax/. Risu supports many extended syntaxes.
+For full syntax, checkout: 
+  - https://www.markdownguide.org/basic-syntax/
+  - https://www.markdownguide.org/extended-syntax/
+
+Risu supports many extended syntaxes.
