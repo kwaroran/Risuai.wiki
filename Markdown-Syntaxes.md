@@ -1,5 +1,5 @@
 # Markdown Syntaxes
-Markdown is a syntax for easily read & write beautiful styled things, you can use it on chat.
+Markdown is a syntax for easily read & write beautiful styled things. On Risu, you can use it on chat.
 
 For example, you can use:
  - `*Italics*`
