@@ -91,4 +91,4 @@ If the varable is a string, it would make varable NaN.
  - example: `{{varrule_min::a::100}}`
 
 # Other Informations
-using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`
+ - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`
