@@ -87,7 +87,7 @@ If the varable is a string, it would make varable NaN.
 sets the variable named `<varname2>` to caculation of `var1 / value`, and remainder would be set in first varible
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
- - example: `{{varrule_min::a::100}}`
+ - example: `{{varrule_overflow::a::100::b}}`
 
 # Other Informations
  - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`
