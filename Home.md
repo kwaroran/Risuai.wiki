@@ -5,8 +5,8 @@ If you are a new for Risu, check this:
 
 If you want to know about Risu's system, check this:
   - Syntaxes
-     - [[Curly Brased Syntaxes]]
      - [[Markdown Syntax]]
+     - [[Curly Brased Syntaxes]]
   - [[Lorebook]]
   - [[Regex Script]]
   - [[SupaMemory]]
