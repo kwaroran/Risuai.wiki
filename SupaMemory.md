@@ -1,16 +1,10 @@
-> Additional Program Required ❌
->
-> AI Model Required ✔️
-> 
-> Non-Chat AI Model API key Needed ❌
-
-# What is SupaMemory?
+# SupaMemory
 SupaMemory is a long-term memory system which almost makes infinite memory.
 Unlike other long-term memory solutions in other frontends, SupaMemory achieves long-term memory byjust simply automaticly request summarize to an AI when token is full, and re-summarizes the summarizations when if its needed.
 
 This solution makes response more reference past chats then other solutions, and works without additional programs.
 
-# How do I able it
+# How to able it
 First, go to the App's settings > other bots and set SupaMemory Model to one of the models.
 
 If the setting is not Auxiliary Model, you have to provide an API key. usely OpenAI key is required. you can put a same key in chat bot settings.
