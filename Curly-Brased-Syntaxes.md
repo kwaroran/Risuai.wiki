@@ -47,7 +47,7 @@ outputs one of the prompt randomly.
 outputs result of the caculation.
  - example: `{{calc::1+9/2}}`
 
-# Variables
+## Variables
 Variable used for making complex bots. this can store values and output in the chat/lorebook and others.
 
 the values doesn't render dynamicly, so editing the prompt might not rerender the chat.
