@@ -1,4 +1,4 @@
-# What is Lorebook?
+# Lorebook
 ![image](https://github.com/kwaroran/RisuAI/assets/116663078/721caabf-ecea-4be2-869b-3538fb21c252)
 
 Lorebook is a place to place other characters, events, user's data and other additional information.
