@@ -4,7 +4,7 @@
 Lorebook is a place to place other characters, events, user's data and other additional information.
 
 each entry of Lorebook is called `lore`. lore activates when one of the activation key is in the recent chat.
-use of the activation key reduces unnecessary tokens, so you can use more memory!
+use of the activation key reduces unnecessary tokens, so you can use more memory.
 
 # Writing Lore
 
