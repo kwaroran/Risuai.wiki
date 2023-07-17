@@ -1,4 +1,4 @@
-# Markdown Syntax
+# Markdown Syntaxes
 Markdown is a syntax for easily read & write beautiful styled things.
 
 For example, you can use:
