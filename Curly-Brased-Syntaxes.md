@@ -7,43 +7,44 @@ For example, if you put `{{char}} is cute` in the main prompt, and roleplay with
 # Basics
 If you know this part, there will be no big problem in making a bot.
 
-## `{{char}}`
+#### `{{char}}`
 outputs character's name if its set.
  - alias: `{{bot}}`
 
-## `{{user}}`
+
+#### `{{user}}`
 outputs user's name if its set.
 
 # Advanced
 This part is for making complex bots. If you are making a bot that isn't complex, you can just ignore this part.
 
-## `{{personality}}`
+#### `{{personality}}`
 outputs character's personality if its set.
  - alias: `{{char_persona}}`
 
-## `{{persona}}`
+#### `{{persona}}`
 outputs user's personality if its set.
  - alias: `{{user_persona}}`
 
-## `{{global_note}}`
+#### `{{global_note}}`
 outputs current global notes if its set.
  - alias: `{{ujb}}`
 
-## `{{chat_index}}`
+#### `{{chat_index}}`
 outputs current index of the chat.
 If it is first message, or unknown, it would output `-1`
 
-## `{{blank}}`
+#### `{{blank}}`
 outputs nothing.
 would be useful for where you need blank but not allowed to by default.
  - alias: `{{none}}`
 
-## `{{random::<values>}}`
+#### `{{random::<values>}}`
 outputs one of the prompt randomly.
  - example: `{{random::hello::bye::good}}`
 
 
-## `{{calc::<formula>}}`
+#### `{{calc::<formula>}}`
 outputs result of the caculation.
  - example: `{{calc::1+9/2}}`
 
@@ -54,36 +55,36 @@ the values doesn't render dynamicly, so editing the prompt might not rerender th
 
 If you are making a bot that isn't complex, you can just ignore this part.
 
-## `{{setvar::<varname>::<val>}}`
+#### `{{setvar::<varname>::<val>}}`
 sets the variable named `<varname>` to `<val>`.
 you can store numbers and strings.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
  - example: `{{setvar::a::10}}`
 
-## `{{addvar::<varname>::<val>}}`
+#### `{{addvar::<varname>::<val>}}`
 adds `<val>` to the variable named `<varname>`
 If the varable is a string, it would make varable NaN
 If the varable is not set, it might not work propally
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
  - example: `{{addvar::a::5}}`
 
-## `{{getvar::<varname>}}`
+#### `{{getvar::<varname>}}`
 outputs variable named `<varname>`.
  - example: `{{getvar::a}}`
 
-## `{{varrule_max::<varname>::<value>}}`
+#### `{{varrule_max::<varname>::<value>}}`
 sets the maximum value of the variable named `<varname>`.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_max::a::100}}`
 
-## `{{varrule_min::<varname>::<value>}}`
+#### `{{varrule_min::<varname>::<value>}}`
 sets the min value of the variable named `<varname>`.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_min::a::100}}`
 
-## `{{varrule_overflow::<varname1>::<value>::<varname2>}}`
+#### `{{varrule_overflow::<varname1>::<value>::<varname2>}}`
 sets the variable named `<varname2>` to caculation of `var1 / value`, and remainder would be set in first varible
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
