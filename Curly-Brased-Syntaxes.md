@@ -1,7 +1,6 @@
 # Curly Brased Syntaxes
 Curly brased syntaxes are custom syntaxes in Risu, which you can use at prompts, character description, chat... and more!
 
-
 For example, if you put `{{char}} is cute` in the main prompt, and roleplay with character named "Hana", the app will convert it to `Hana is cute`.
 
 # Basics
