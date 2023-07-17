@@ -55,36 +55,36 @@ the values doesn't render dynamicly, so editing the prompt might not rerender th
 If you are making a bot that isn't complex, you can just ignore this part.
 
 ## `{{setvar::<varname>::<val>}}`
-sets the variablenamed <varname> to <val>.
+sets the variable named `<varname>` to `<val>`.
 you can store numbers and strings.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
  - example: `{{setvar::a::10}}`
 
 ## `{{addvar::<varname>::<val>}}`
-adds <val> to the variablenamed <varname>
+adds `<val>` to the variable named `<varname>`
 If the varable is a string, it would make varable NaN
 If the varable is not set, it might not work propally
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
  - example: `{{addvar::a::5}}`
 
 ## `{{getvar::<varname>}}`
-outputs variable named <varname>.
+outputs variable named `<varname>`.
  - example: `{{getvar::a}}`
 
 ## `{{varrule_max::<varname>::<value>}}`
-sets the maximum value of the variable named <varname>.
+sets the maximum value of the variable named `<varname>`.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_max::a::100}}`
 
 ## `{{varrule_min::<varname>::<value>}}`
-sets the min value of the variable named <varname>.
+sets the min value of the variable named `<varname>`.
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_min::a::100}}`
 
 ## `{{varrule_overflow::<varname1>::<value>::<varname2>}}`
-sets the variable named <varname2> to caculation of `var1 / value`, and remainder would be set in first varible
+sets the variable named `<varname2>` to caculation of `var1 / value`, and remainder would be set in first varible
 only works when this syntax is in the chat or first message, otherwize it would be ignored.
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_min::a::100}}`
