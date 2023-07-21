@@ -10,5 +10,7 @@
 
 "Emotion Images", also known as Expressions is the most commonly used "Character Display".
 
-To do this, set the "Additional Character Screen" you just only have to upload the images, set the emotion name like "happiness"
+To do this, set the "Additional Character Screen" you just only have to upload the images, set the emotion name as words like "happiness".
+additionaly, emotion named neutral will be default emotion if it exists. must be more then 3 images to work properly.
+
 After that, every time the character sends the messages, the image will dymanicly change.
