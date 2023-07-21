@@ -46,3 +46,10 @@ makes the prompt as "end of the whole prompt"
 ## Regex Effects
 
 "Regex Effects" Makes the Effects on Regex.
+
+### `@@emo <name>`
+sets the emotion display to `<name>`
+
+### `@@repeat_back <pos>`
+If regex doesn't have a match, it copys the match from previous prompt
+`<pos>` determines the positon of the prompt. it can be: `end`, `start`, `end_nl`, `start_nl`
