@@ -18,7 +18,7 @@ For example, you might want to find all instances of phone numbers in a text, bu
 The Finded strings are known as "Matches", which we use for Risu.
 
 ## What is it used?
-Regex on Risu is offtenly used for showing displays with [[HTML Syntaxes]]
+Regex on Risu is oftenly used for showing displays with [[HTML Syntaxes]]
 
 For example, if you want to show complex GUI made by HTML with it. If you put HTML at the prompt and made AI to send the HTML again and again, It would take many tokens, and AI wouldn't Most likely won't work even.
 
