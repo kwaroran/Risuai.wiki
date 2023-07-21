@@ -8,6 +8,7 @@ If you want to know about Risu's system, check this:
      - [[Markdown Syntaxes]]
      - [[Curly Brased Syntaxes]]
      - [[HTML Syntaxes]]
+     - [[@ Syntaxes]]
   - [[Lorebook]]
   - [[Regex Script]]
   - [[SupaMemory]]
