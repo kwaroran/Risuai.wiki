@@ -9,6 +9,7 @@ If you want to know about Risu's system, check this:
      - [[Curly Brased Syntaxes]]
      - [[HTML Syntaxes]]
      - [[@ Syntaxes]]
+  - [[Character Display]]
   - [[Lorebook]]
   - [[Regex Script]]
   - [[SupaMemory]]
