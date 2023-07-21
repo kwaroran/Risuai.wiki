@@ -10,6 +10,7 @@ If you want to know about Risu's system, check this:
      - [[HTML Syntaxes]]
      - [[@ Syntaxes]]
   - [[Additional Character Screen]]
+      - [[Emotion Images|Additional Character Screen#Emotion Images]]
   - [[Lorebook]]
   - [[Regex Script]]
   - [[SupaMemory]]
