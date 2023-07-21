@@ -90,5 +90,5 @@ If the varable is a string, it would make varable NaN.
  - example: `{{varrule_overflow::a::100::b}}`
 
 # Other Informations
- - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`. but using this syntax is usably unrecommended dude to [[HTML Syntaxes]]
+ - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`. but using this syntax is unrecommended dude to [[HTML Syntaxes]]
  - you can also nest the syntax, like: `{{calc::9 + {{getvar::a}} + 1}}`. The syntax can be nested up to 255 levels deep. if you nest it furder, it might not render properly
