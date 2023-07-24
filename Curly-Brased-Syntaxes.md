@@ -89,6 +89,35 @@ only works when this syntax is in the chat or first message, otherwize it would 
 If the varable is a string, it would make varable NaN.
  - example: `{{varrule_overflow::a::100::b}}`
 
+## Conditions
+Checks the value and returns `0` or `1` according to the value.
+used for `{#if #}` syntax
+
+#### `{{equal::<data1>::<data2>}}`
+checks data1 and data2 is equal.
+ - example: `{{equal::10::10}}`
+
+#### `{{not_equal::<data1>::<data2>}}`
+checks data1 and data2 is not equal.
+ - example: `{{not_equal::10::11}}`
+
+#### `{{greater::<data1>::<data2>}}`
+checks data1 is greater than data2.
+ - example: `{{greater::15::11}}`
+
+#### `{{greater_equal::<data1>::<data2>}}`
+checks data1 is greater or equal than data2.
+ - example: `{{greater_equal::15::11}}`
+
+#### `{{less::<data1>::<data2>}}`
+checks data1 is less than data2.
+ - example: `{{less::10::11}}`
+
+#### `{{less_equal::<data1>::<data2>}}`
+checks data1 is less or equal than data2.
+ - example: `{{less_equal::10::11}}`
+
+
 # Other Informations
  - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`. but using this syntax is unrecommended dude to [[HTML Syntaxes]]
  - you can also nest the syntax, like: `{{calc::9 + {{getvar::a}} + 1}}`. The syntax can be nested up to 255 levels deep. if you nest it furder, it might not render properly
