@@ -90,7 +90,7 @@ If the varable is a string, it would make varable NaN.
  - example: `{{varrule_overflow::a::100::b}}`
 
 ## Conditions
-Checks the value and returns `0` or `1` according to the value.
+checks the value and returns `0` or `1` according to the value.
 used for `{#if #}` syntax
 
 #### `{{equal::<data1>::<data2>}}`
@@ -116,6 +116,18 @@ checks data1 is less than data2.
 #### `{{less_equal::<data1>::<data2>}}`
 checks data1 is less or equal than data2.
  - example: `{{less_equal::10::11}}`
+
+#### `{{and::<data1>::<data2>}}`
+checks data1 and data2 is both truty (is 1)
+ - example: `{{and::1::1}}`
+
+#### `{{or::<data1>::<data2>}}`
+checks one of data1 or data2 is truty (is 1)
+ - example: `{{or::1::0}}`
+
+#### `{{not::<data1>}}`
+checks data 1 is not truthy
+ - example: `{{not::0}}`
 
 
 # Other Informations
