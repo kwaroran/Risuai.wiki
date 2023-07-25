@@ -126,10 +126,24 @@ checks one of data1 or data2 is truty (is 1)
  - example: `{{or::1::0}}`
 
 #### `{{not::<data1>}}`
-checks data 1 is not truthy
+checks data 1 is not truthy (is not 1)
  - example: `{{not::0}}`
+
+## Block Syntax
+Block Syntax is used for conditional prompts and looping. and also uses `{#something #}` instead of `{{something}}`
+
+### {#if <a> #}
+if <a> is truty (is 1), returns prompt inside.
+if <a> is not truty (is not 1), removes prompt inside.
+
+ - example
+```
+{#if {{or::{{getvar::a}}::{{getvar::b}}}}
+{{char}} must output sucess
+#}
+```
 
 
 # Other Informations
- - using `<something>` also works like `{{something}}`. for example, `<user>` is also equalivent with `{{user}}`. but using this syntax is unrecommended dude to [[HTML Syntaxes]]
+ - using `<something>` might work like `{{something}}` for some syntaxes. for example, `<user>` is also equalivent with `{{user}}`. but using this syntax is unrecommended and depreciated dude to [[HTML Syntaxes]]
  - you can also nest the syntax, like: `{{calc::9 + {{getvar::a}} + 1}}`. The syntax can be nested up to 255 levels deep. if you nest it furder, it might not render properly
