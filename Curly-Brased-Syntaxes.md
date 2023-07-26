@@ -42,6 +42,17 @@ would be useful for where you need blank but not allowed to by default.
 outputs one of the prompt randomly.
  - example: `{{random::hello::bye::good}}`
 
+#### `{{random::<values>}}`
+outputs one of the prompt randomly.
+ - example: `{{random::hello::bye::good}}`
+
+#### `{{previous_char_chat}}`
+outputs character's previous chat, if it is used on chat.
+ - example: `{{random::hello::bye::good}}`
+
+#### `{{previous_user_chat}}`
+outputs user's previous chat, if it is used on chat.
+ - example: `{{random::hello::bye::good}}`
 
 #### `{{calc::<formula>}}`
 outputs result of the caculation.
