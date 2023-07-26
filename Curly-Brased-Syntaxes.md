@@ -25,9 +25,21 @@ outputs character's personality if its set.
 outputs user's personality if its set.
  - alias: `{{user_persona}}`
 
+#### `{{description}}`
+outputs character's description if its set.
+ - alias: `{{char_desc}}`
+
+### `{{example_message}}`
+outputs character's example_message
+ - alias: `{{example_dialogue}}`
+
+### `{{main_prompt}}`
+outputs current main prompt
+ - alias: `{{system_prompt}}`
+
 #### `{{global_note}}`
 outputs current global notes if its set.
- - alias: `{{ujb}}`
+ - alias: `{{ujb}}`, `{{system_note}}`
 
 #### `{{chat_index}}`
 outputs current index of the chat.
@@ -48,11 +60,11 @@ outputs one of the prompt randomly.
 
 #### `{{previous_char_chat}}`
 outputs character's previous chat, if it is used on chat.
- - example: `{{random::hello::bye::good}}`
+ - example: `{{previous_char_chat}}`
 
 #### `{{previous_user_chat}}`
 outputs user's previous chat, if it is used on chat.
- - example: `{{random::hello::bye::good}}`
+ - example: `{{previous_user_chat}}`
 
 #### `{{calc::<formula>}}`
 outputs result of the caculation.
