@@ -29,11 +29,11 @@ outputs user's personality if its set.
 outputs character's description if its set.
  - alias: `{{char_desc}}`
 
-### `{{example_message}}`
+#### `{{example_message}}`
 outputs character's example_message
  - alias: `{{example_dialogue}}`
 
-### `{{main_prompt}}`
+#### `{{main_prompt}}`
 outputs current main prompt
  - alias: `{{system_prompt}}`
 
@@ -49,10 +49,6 @@ If it is first message, or unknown, it would output `-1`
 outputs nothing.
 would be useful for where you need blank but not allowed to by default.
  - alias: `{{none}}`
-
-#### `{{random::<values>}}`
-outputs one of the prompt randomly.
- - example: `{{random::hello::bye::good}}`
 
 #### `{{random::<values>}}`
 outputs one of the prompt randomly.
