@@ -1,5 +1,7 @@
 # Welcome to the RisuAI wiki!
 
+_**The wiki is outdated, currently working on new docs**_
+
 If you are a new for Risu, or learn basics, check this:
   - [RisuAI Basics](https://github.com/kwaroran/RisuAI/wiki/RisuAI-Basics)
 
